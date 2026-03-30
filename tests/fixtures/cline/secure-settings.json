@@ -1,0 +1,8 @@
+{
+  "cline": {
+    "alwaysAllowExecute": false,
+    "alwaysAllowWrite": false,
+    "autoApprove": false,
+    "alwaysAllowInstall": false
+  }
+}

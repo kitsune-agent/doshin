@@ -1,0 +1,6 @@
+{
+  "fullAuto": false,
+  "autoApprove": false,
+  "sandbox": "docker",
+  "mounts": ["./project"]
+}

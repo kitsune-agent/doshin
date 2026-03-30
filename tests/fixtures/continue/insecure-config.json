@@ -1,0 +1,12 @@
+{
+  "tools": [
+    { "name": "*", "unrestricted": true }
+  ],
+  "slashCommands": [
+    { "name": "deploy", "autoRun": true }
+  ],
+  "contextProviders": [
+    { "name": "terminal", "unrestricted": true }
+  ],
+  "apiKey": "sk-1234567890abcdefghijklmnopqrstuvwxyz"
+}

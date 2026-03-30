@@ -1,0 +1,7 @@
+{
+  "fullAuto": true,
+  "autoApprove": true,
+  "sandbox": false,
+  "mounts": ["/etc", "/root", "/home"],
+  "apiKey": "sk-1234567890abcdefghijklmnopqrstuvwxyz"
+}

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "read": true,
+    "write": false,
+    "autoApprove": false
+  },
+  "toolPolicies": {
+    "default": "deny",
+    "search": "allow"
+  },
+  "sandbox": "docker",
+  "bypassSecurity": false,
+  "hooks": {
+    "unrestricted": false,
+    "allowlist": ["https://api.example.com/hook"]
+  }
+}

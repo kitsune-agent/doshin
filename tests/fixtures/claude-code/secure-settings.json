@@ -1,0 +1,4 @@
+{
+  "permissionMode": "default",
+  "allowedTools": ["Bash(npm test)", "Bash(npm run lint)"]
+}

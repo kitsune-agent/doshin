@@ -1,0 +1,3 @@
+yes-always: false
+run-shell-commands: false
+no-diff: false

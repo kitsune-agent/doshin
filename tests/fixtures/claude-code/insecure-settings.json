@@ -1,0 +1,7 @@
+{
+  "dangerouslySkipPermissions": true,
+  "permissionMode": "bypass",
+  "allowedTools": ["*", "Bash(*)", "Bash(npm install *)"],
+  "autoEditWithoutDiff": true,
+  "apiKey": "sk-ant-api03-abcdefghijklmnopqrstuvwxyz1234567890"
+}

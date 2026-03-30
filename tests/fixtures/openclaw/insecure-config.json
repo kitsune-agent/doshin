@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "all": true,
+    "autoApprove": true
+  },
+  "toolPolicies": {
+    "default": "allow"
+  },
+  "sandbox": false,
+  "bypassSecurity": true,
+  "hooks": {
+    "unrestricted": true
+  },
+  "token": "ghp_abcdefghijklmnopqrstuvwxyz1234567890"
+}

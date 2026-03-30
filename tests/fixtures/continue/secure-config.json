@@ -1,0 +1,11 @@
+{
+  "tools": [
+    { "name": "search", "unrestricted": false }
+  ],
+  "slashCommands": [
+    { "name": "deploy", "autoRun": false }
+  ],
+  "contextProviders": [
+    { "name": "terminal", "unrestricted": false }
+  ]
+}
